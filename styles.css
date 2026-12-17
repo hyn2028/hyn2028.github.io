@@ -346,10 +346,36 @@ p {
 
   .paper {
     grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 0;
+    background: transparent;
+  }
+
+  .paper:hover {
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .paper:target {
+    margin-inline: -10px;
+    padding: 10px;
   }
 
   .paper-thumb {
-    width: min(100%, 260px);
-    height: 160px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .exp-entry {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .exp-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
   }
 }
